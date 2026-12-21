@@ -29,8 +29,8 @@ _2026 - Present_
 
 Bridge application development and AWS delivery in partnership with IT/DevOps, covering Terraform modules, environment configuration and secrets, observability and operational readiness, and data orchestration.
 
-- Designed and built a shared PowerShell developer platform for workspace setup, environment activation, local builds, and service workflows across Maven and Nx projects.
-- Use Claude Code and Codex to scope parallel development work and verify AI-assisted design findings against source code.
+- Designed and built a shared PowerShell developer platform for Maven and Nx, covering workspace setup, environment activation, and service workflows. Developers and CI/CD pipelines run the same build and test commands.
+- Found service configuration and environment isolation issues in a proposed platform redesign by using Claude to cross-check a Codex assessment against the PowerShell source.
 - Facilitated organization-wide adoption of an automated security scanning platform (SAST/SCA/DAST) integrated into CI/CD, supporting ISO 27001 compliance objectives across the repository fleet.
 - Built an internal package-registry and artifact-distribution system with defined publish pipelines across multiple product lines.
 - Develop and operate AWS Glue, Step Functions, and EventBridge workflows, including scheduling, dependency handling, recovery, and production support.

@@ -17,7 +17,8 @@ Platform Engineer with 17+ years in software development and 8+ years in DevOps,
 **Platform Engineer** (formerly Lead Data Engineer) | _2026 - Present_  
 Bridge application development and AWS delivery with IT/DevOps: Terraform modules, configuration and secrets, observability, and data orchestration.
 
-- Designed and built a PowerShell developer platform for Maven and Nx. Use Claude Code and Codex to coordinate parallel work and verify design findings against source.
+- Built a shared PowerShell developer platform for Maven and Nx so developers and CI/CD pipelines run the same build and test commands.
+- Found configuration and environment isolation issues in a proposed redesign by checking a Codex assessment against source with Claude.
 - Delivered the first working proof of concept for a medallion-architecture data lake (S3, AWS Glue, Step Functions, EventBridge) processing medical imaging (DICOM) data, and drove ISO 27001-aligned security-scanning adoption across the repository fleet.
 
 ### CRC GROUP, Charlotte, NC (Remote)
