@@ -2,7 +2,7 @@
 
 > [justinbeeson@gmail.com](mailto:justinbeeson@gmail.com) · [linkedin.com/in/justinbeeson](https://www.linkedin.com/in/justinbeeson) · [github.com/thisjustin816](https://github.com/thisjustin816)
 
-Platform Engineer with 17+ years in software development and 8+ years in DevOps, internal developer platforms, and cloud engineering across Azure and AWS. Regulated healthcare and medical device software throughout, built to HIPAA, FDA, and ISO 27001 standards.
+Platform Engineer with 17+ years in software development and 8+ years in DevOps, internal developer platforms, and cloud engineering across Azure and AWS. Experience includes regulated healthcare and medical device software.
 
 ## KEY SKILLS & PROFICIENCIES
 
@@ -17,7 +17,7 @@ Platform Engineer with 17+ years in software development and 8+ years in DevOps,
 **Platform Engineer** (formerly Lead Data Engineer) | _2026 - Present_  
 Bridge application development and AWS delivery with IT/DevOps: Terraform modules, configuration and secrets, observability, and data orchestration.
 
-- Building the internal developer platform: CLI tooling for local build/test workflows and CI/CD deployment scripting, cutting delivery friction.
+- Designed and built a PowerShell developer platform for Maven and Nx. Use Claude Code and Codex to coordinate parallel work and verify design findings against source.
 - Delivered the first working proof of concept for a medallion-architecture data lake (S3, AWS Glue, Step Functions, EventBridge) processing medical imaging (DICOM) data, and drove ISO 27001-aligned security-scanning adoption across the repository fleet.
 
 ### CRC GROUP, Charlotte, NC (Remote)
@@ -25,8 +25,8 @@ Bridge application development and AWS delivery with IT/DevOps: Terraform module
 **Lead Platform Engineer** | _2024 - 2026_  
 Architected, built, and maintained CI/CD and infrastructure automation for 30+ development teams with cross-functional engineering groups using Terraform, Azure DevOps, and the Azure cloud.
 
-- Developed an automated drift reporting system for 2,000+ Terraform IaC pipelines, improving visibility and remediation of configuration drift.  
-- Built orchestration tooling for Azure DevOps instance migrations using the open-source [Migration Tools](https://github.com/nkdAgility/azure-devops-migration-tools), AzDOCmd, and REST APIs.
+- Built drift detection for 2,000+ Terraform pipelines, with auto-updating wiki dashboards by line of business and Azure Boards bugs linked to affected repositories.
+- Automated Azure DevOps migrations using open source tooling and REST APIs. Served on call for production web app deployments.
 
 ### NUVASIVE (now Globus Medical), San Diego, CA
 
@@ -45,7 +45,7 @@ Led testing efforts for embedded media and set-top box systems. Created automate
 ## PERSONAL PROJECTS
 
 **Open Source Modules & Automation Tooling**  
-On [GitHub](https://github.com/thisjustin816) and [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816): `AzDOCmd` · `JBUtils` · `PSModuleUtils` (Azure DevOps, CI/CD, data automation) and [`terraform-null-label`](https://github.com/thisjustin816/terraform-null-label) (AWS/Azure resource naming).
+On [GitHub](https://github.com/thisjustin816) and [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816): `AzDOCmd` · `JBUtils` · `PSModuleUtils` (Azure DevOps, CI/CD, data automation) and [`terraform-null-label`](https://github.com/thisjustin816/terraform-null-label) (a shared naming model with AWS- and Azure-specific rules).
 
 ## EDUCATION
 

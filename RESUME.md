@@ -29,7 +29,8 @@ _2026 - Present_
 
 Bridge application development and AWS delivery in partnership with IT/DevOps, covering Terraform modules, environment configuration and secrets, observability and operational readiness, and data orchestration.
 
-- Building Carlsmed's internal developer platform with CLI-driven tooling for local build/test workflows and CI/CD deployment scripting, reducing environment-setup and delivery friction across engineering teams.
+- Designed and built a shared PowerShell developer platform for workspace setup, environment activation, local builds, and service workflows across Maven and Nx projects.
+- Use Claude Code and Codex to scope parallel development work and verify AI-assisted design findings against source code.
 - Facilitated organization-wide adoption of an automated security scanning platform (SAST/SCA/DAST) integrated into CI/CD, supporting ISO 27001 compliance objectives across the repository fleet.
 - Built an internal package-registry and artifact-distribution system with defined publish pipelines across multiple product lines.
 - Develop and operate AWS Glue, Step Functions, and EventBridge workflows, including scheduling, dependency handling, recovery, and production support.
@@ -51,7 +52,8 @@ _2024 - 2026_
 
 Architected, built, and maintained CI/CD and infrastructure automation for 30+ development teams across diverse software products using Terraform, Azure DevOps, and the Azure cloud. Collaborated with cross-functional engineering teams on consistent, auditable infrastructure standards supporting secure data processing and analytics workflows.
 
-- Developed an automated drift reporting system for 2,000+ Terraform IaC pipelines, enabling proactive detection and remediation of configuration drift through shared dashboards and automated ticket creation.  
+- Built drift detection for 2,000+ Terraform pipelines. The system updated wiki dashboards with drift metrics by line of business and opened Azure Boards bugs linked to affected repositories.
+- Served on call for production web app deployments, joining live incident calls to troubleshoot and help resolve deployment failures.
 - Automated Azure DevOps instance migrations by combining the open-source [Azure DevOps Migration Tools](https://github.com/nkdAgility/azure-devops-migration-tools) with the AzDOCmd PowerShell module and direct REST API calls.
 - Built PowerShell and Terraform-based tooling to migrate batches of virtual machines across Azure tenants, reducing manual intervention and wait times by up to 90% while improving reliability.
 
@@ -119,7 +121,7 @@ PowerShell modules published to the [PSGallery](https://www.powershellgallery.co
 | [**AzDOCmd**](https://github.com/thisjustin816/AzDO)                              | PowerShell-based tooling to interact with the Azure DevOps REST API, automating reporting, data queries, and build metadata collection.                   |
 | [**JBUtils**](https://github.com/thisjustin816/JBUtils)                           | Utilities for PowerShell including process management and data handling improvements.                                                                     |
 | [**PSModuleUtils**](https://github.com/thisjustin816/PSModuleUtils)               | Functions that automate building, testing, and publishing PowerShell modules, supporting CI/CD pipelines.                                                 |
-| [**terraform-null-label**](https://github.com/thisjustin816/terraform-null-label) | Terraform module for consistent labels and provider-aware AWS and Azure resource names, with per-service naming rules and an automated release workflow. |
+| [**terraform-null-label**](https://github.com/thisjustin816/terraform-null-label) | Extended Cloud Posse's module to generate valid AWS and Azure resource names from a shared naming model, with configurable rules by provider and service. |
 
 ### Retro Game QA & Playtesting
 
