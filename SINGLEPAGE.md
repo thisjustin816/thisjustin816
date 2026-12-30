@@ -46,7 +46,7 @@ Led testing efforts for embedded media and set-top box systems. Created automate
 ## PERSONAL PROJECTS
 
 **Open Source Modules & Automation Tooling**  
-On [GitHub](https://github.com/thisjustin816) and [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816): `AzDOCmd` · `JBUtils` · `PSModuleUtils` (Azure DevOps, CI/CD, data automation) and [`terraform-null-label`](https://github.com/thisjustin816/terraform-null-label) (a shared naming model with AWS- and Azure-specific rules).
+[PlatformToolsTemplate](https://github.com/thisjustin816/PlatformToolsTemplate) gives developers and CI the same PowerShell build and test commands. [GitHub](https://github.com/thisjustin816) projects include [`terraform-null-label`](https://github.com/thisjustin816/terraform-null-label) for AWS and Azure naming and three [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816) modules (`AzDOCmd`, `JBUtils`, and `PSModuleUtils`).
 
 ## EDUCATION
 

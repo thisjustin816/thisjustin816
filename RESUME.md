@@ -114,10 +114,11 @@ Performed functional and user interface testing for embedded media software and 
 
 ### Open Source Modules & Automation Tooling
 
-PowerShell modules published to the [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816) plus a maintained Terraform module, covering automation, data processing, cloud naming standards, and CI/CD integration.
+PowerShell modules are available on the [PSGallery](https://www.powershellgallery.com/profiles/thisJUSTin816).
 
 |                                      Project                                      |                                                                        Description                                                                        |
 | :-------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [PlatformToolsTemplate](https://github.com/thisjustin816/PlatformToolsTemplate) | Created a PowerShell template that lets developers, CI, and coding agents use the same commands to set up repositories, build and test services, and run them locally or with cloud dependencies. |
 | [**AzDOCmd**](https://github.com/thisjustin816/AzDO)                              | PowerShell-based tooling to interact with the Azure DevOps REST API, automating reporting, data queries, and build metadata collection.                   |
 | [**JBUtils**](https://github.com/thisjustin816/JBUtils)                           | Utilities for PowerShell including process management and data handling improvements.                                                                     |
 | [**PSModuleUtils**](https://github.com/thisjustin816/PSModuleUtils)               | Functions that automate building, testing, and publishing PowerShell modules, supporting CI/CD pipelines.                                                 |
